@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="">
+<head>
+  <meta charset="UTF-8">
+  <title>Error</title>
+</head>
+<body>
+<h1>Error Page</h1>
+<!--/*@thymesVar id="error" type=""*/-->
+<p th:text="${error}"></p>
+<a th:href="@{/}">Back to Home</a>
+</body>
+</html>
